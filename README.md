@@ -14,7 +14,7 @@ Frontend developer based in **New Jersey**. I build clean, responsive web apps w
 | **GoalTracker** | Team app for personal and group goals, with points, badges and group leaderboards | React, Vite, Tailwind CSS, Firebase | [Live demo](https://goaltracker-web.vercel.app) · [Code](https://github.com/Mcgumoon/GoalTracker) |
 | **Our Blooms** | Responsive flower shop website with reusable components and smooth navigation | React, Tailwind CSS, Framer Motion | [Live demo](https://our-blooms-shop.vercel.app) · [Code](https://github.com/Mcgumoon/ourBlooms) |
 | **Portfolio** | My personal site, with content managed in a headless CMS | TypeScript, Tailwind CSS, Contentful | [Live](https://ashleyldavila.vercel.app) · [Code](https://github.com/Mcgumoon/myPortfolio) |
-| **Wedding Invitation** | Online wedding invitation website | React, Vite, Tailwind CSS | [Live](https://wedding-invitation-kappa-drab.vercel.app) · [Code](https://github.com/Mcgumoon/weddingInvitation) |
+| **Wedding Invitation** | Mobile-friendly wedding invitation site with schedule, registry and RSVP pages | React, Vite, Tailwind CSS | [Code](https://github.com/Mcgumoon/weddingInvitation) |
 | **Laravel Task Manager** | CRUD task manager with search, validation and pagination | Laravel, PHP, Bootstrap | [Code](https://github.com/Mcgumoon/laravel-task-manager) |
 | **PKU Label App** | Research project: mobile app that reads food labels and estimates phenylalanine for people with PKU | Flutter, Supabase | [Paper](https://assets.ctfassets.net/166ordzoozgu/1VxI8bMhPId8lXUK7PLk01/8d8fafcc1d99d67399ed512569cfd0b4/PKU_Label___Ashley_Davila.pdf) |
 
